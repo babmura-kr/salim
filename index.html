@@ -16,7 +16,7 @@
     <link rel="canonical" href="https://babmura-kr.github.io/salim/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
     <style>
       :root {
         color-scheme: light dark;
@@ -128,10 +128,17 @@
         background: #fdf5e4;
       }
       h1 {
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700;
-        font-size: 50px; line-height: 1.02; margin: 0 0 4px; text-align: left;
-        letter-spacing: -0.01em;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+        font-size: 38px; line-height: 1.14; margin: 0 0 4px; text-align: left;
+        letter-spacing: -0.01em; white-space: nowrap;
       }
+      @media (max-width: 700px) {
+        .avatar-row { flex-direction: column; align-items: center; gap: 8px; }
+        .avatar-row > div { padding-top: 0; text-align: center; }
+        .handle-row { justify-content: center; }
+        h1 { text-align: center; font-size: 28px; white-space: normal; }
+      }
+      @media (max-width: 360px) { h1 { font-size: 24px; } }
       .handle-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
       .handle { color: var(--terra-deep); font-weight: 900; font-size: 14.5px; }
       .handle small { color: var(--ink-soft); font-weight: 700; font-size: 13px; }
@@ -143,11 +150,11 @@
       }
       .copy-btn:active { transform: scale(0.96); }
       .slogan {
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700;
-        font-size: 36px; line-height: 1.15;
-        margin: 18px auto 0; max-width: 520px;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+        font-size: 29px; line-height: 1.35;
+        margin: 20px auto 0; max-width: 520px;
       }
-      .slogan b { color: var(--terra); font-weight: 700; }
+      .slogan b { color: var(--terra); font-weight: 400; }
       .hero-sub {
         margin: 10px auto 0; max-width: 500px;
         font-size: 15.5px; line-height: 1.7; font-weight: 500; color: var(--ink-soft);
@@ -176,8 +183,8 @@
       /* ---------- sections ---------- */
       .col { display: grid; gap: 32px; margin-top: 30px; }
       section > h2 {
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700;
-        font-size: 40px; line-height: 1.1; margin: 0 2px 4px; letter-spacing: -0.01em;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+        font-size: 29px; line-height: 1.2; margin: 0 2px 4px; letter-spacing: -0.01em;
       }
       section > .lede { margin: 0 2px 14px; color: var(--ink-soft); font-size: 14.5px; line-height: 1.65; font-weight: 500; }
       section > .lede b { color: var(--terra-deep); }
@@ -239,7 +246,7 @@
         flex: none; width: 52px; height: 52px; border-radius: 16px;
         display: grid; place-items: center;
         background: var(--card); color: var(--wood-deep);
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-size: 32px; line-height: 1;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-size: 25px; line-height: 1;
         box-shadow: 0 4px 12px rgba(120, 80, 35, 0.14);
       }
       @media (prefers-color-scheme: dark) { .item-initial { color: var(--butter); } }
@@ -278,7 +285,7 @@
       }
       .video-head { padding: 20px 20px 16px; background: var(--card-2); }
       .video-kicker { font-size: 12.5px; font-weight: 900; color: var(--terra-deep); }
-      .video-head h3 { font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700; font-size: 38px; margin: 4px 0 6px; line-height: 1.05; }
+      .video-head h3 { font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400; font-size: 29px; margin: 4px 0 6px; line-height: 1.2; }
       .video-head p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; }
       .video-watch {
         display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
@@ -301,7 +308,7 @@
         flex: none; width: 50px; height: 50px; border-radius: 15px;
         display: grid; place-items: center;
         background: var(--sage-soft); color: var(--wood-deep);
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-size: 30px; line-height: 1;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-size: 24px; line-height: 1;
       }
       @media (prefers-color-scheme: dark) { .buy-initial { color: var(--butter); } }
       .buy-main { flex: 1; min-width: 0; }
@@ -327,7 +334,7 @@
         margin-top: 8px; font-size: 11.5px; font-weight: 900; letter-spacing: 0.08em;
         color: var(--terra-deep); background: var(--terra-soft); padding: 4px 10px; border-radius: 99px;
       }
-      .video-empty h3 { font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700; font-size: 34px; line-height: 1.1; margin: 4px 0 0; }
+      .video-empty h3 { font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400; font-size: 25px; line-height: 1.25; margin: 4px 0 0; }
       .video-empty p { margin: 0; max-width: 430px; font-size: 14px; line-height: 1.65; color: var(--ink-soft); font-weight: 500; }
       .video-empty a {
         margin-top: 12px; display: inline-flex; align-items: center; justify-content: center;
@@ -347,7 +354,7 @@
         width: 38px; height: 38px; border-radius: 50%;
         display: grid; place-items: center;
         background: var(--butter-soft); color: var(--wood-deep);
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-size: 26px; line-height: 1; margin-bottom: 10px;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-size: 18px; line-height: 1; margin-bottom: 10px;
       }
       @media (prefers-color-scheme: dark) { .step-num { color: var(--butter); } }
       .step h3 { margin: 0 0 5px; font-size: 16px; font-weight: 900; }
@@ -368,7 +375,7 @@
         flex: none; width: 38px; height: 38px; border-radius: 50%;
         display: grid; place-items: center;
         background: var(--butter-soft); color: var(--wood-deep);
-        font-family: "Dongle", "Noto Sans KR", sans-serif; font-size: 26px; line-height: 1;
+        font-family: "Jua", "Noto Sans KR", sans-serif; font-size: 18px; line-height: 1;
       }
       @media (prefers-color-scheme: dark) { .q-num { color: var(--butter); } }
       .q-title { flex: 1; font-size: 16.5px; font-weight: 900; line-height: 1.4; }
@@ -401,7 +408,7 @@
       .tiny-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; }
       .tiny-row img { border-radius: 50%; object-fit: cover; object-position: 50% 45%; border: 2px solid var(--butter); background: #fdf5e4; }
       .profile-card .txt { flex: 1; min-width: 0; }
-      .profile-card h3 { margin: 0 0 5px; font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700; font-size: 28px; line-height: 1.05; }
+      .profile-card h3 { margin: 0 0 5px; font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400; font-size: 22px; line-height: 1.25; }
       .profile-card p { margin: 0 0 14px; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; }
       .dl-row { display: flex; flex-wrap: wrap; gap: 8px; }
       .dl-btn {
@@ -429,7 +436,7 @@
         margin-top: 32px; text-align: center;
         color: var(--ink-soft); font-size: 12.5px; line-height: 1.75; font-weight: 500;
       }
-      footer .foot-name { font-family: "Dongle", "Noto Sans KR", sans-serif; font-weight: 700; font-size: 26px; color: var(--ink); }
+      footer .foot-name { font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400; font-size: 22px; color: var(--ink); }
       footer a { color: var(--terra-deep); font-weight: 900; text-decoration: none; display: inline-block; padding: 6px 4px; }
     </style>
   </head>
