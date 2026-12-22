@@ -465,7 +465,7 @@
           <p class="slogan">쪼끄만 햄찌가 <b>끙끙대며 찾아온</b> 자취·살림 꿀템!</p>
           <p class="hero-sub">쪼끄만 햄찌가 끙끙대며 찾아온 자취·살림 꿀템! 영상 속 제품 <b>최저가 링크를 여기에 다 모아뒀어요</b>.</p>
           <div class="cta-row">
-            <a class="cta-main" href="#videos">영상별 추천템 최저가 보기 ↓</a>
+            <a class="cta-main" id="ctaMain" href="https://link.coupang.com/a/jGPzeeFUho" target="_blank" rel="noopener sponsored">🔥 영상 속 그 템 최저가 바로 보기 →</a>
             <a class="cta-sub" href="https://www.youtube.com/@wildframe_studio_kr" target="_blank" rel="noopener">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#c2674b"/><path d="M10 8.2v7.6L16.4 12 10 8.2Z" fill="#fff8f0"/></svg>
               유튜브 채널 바로가기
@@ -604,6 +604,8 @@
         var VIDEOS = D.videos || [];
         var ITEMS = D.items || [];
         var FAQS = D.faqs || [];
+        /* 어그로용 상단 버튼: 최신 영상 첫 상품 쿠팡 링크로 바로 이동 */
+        (function(){ var c=document.getElementById("ctaMain"); var v=VIDEOS[0]; var it=v&&v.items&&v.items[0]; if(c&&it&&it.link){ c.href=it.link; c.textContent="🔥 영상 속 그 템 "+(it.price||"")+" 최저가 바로 보기 →"; } })();
 
         function esc(s) {
           return String(s == null ? "" : s)
