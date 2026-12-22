@@ -42,6 +42,24 @@ window.SALIM = {
   */
   videos: [
     {
+      title: "3번 · 냉장고 옆 15cm 틈새에 쏙! 코멧 4단 트롤리, 햄찌가 밀어 넣었어요",
+      desc: "냉장고 옆 좁은 틈새에 쏙 들어가는 코멧 트롤리예요.",
+      youtube: "https://youtube.com/shorts/TOWsMs6bhCA",
+      kicker: "3번",
+      items: [
+        { initial: "트", name: "코멧 15cm 틈새 4단 트롤리", price: "11,990원", link: "https://link.coupang.com/a/jGWrM9tW32" }
+      ]
+    },
+    {
+      title: "2번 · 냉장고에 착 붙는 코멧 자석 선반, 햄찌가 붙여봤어요",
+      desc: "냉장고에 착 붙는 코멧 자석 선반이에요.",
+      youtube: "https://youtube.com/shorts/qfcH2zXuuUM",
+      kicker: "2번",
+      items: [
+        { initial: "선", name: "코멧 냉장고 자석 선반", price: "5,990원", link: "https://link.coupang.com/a/jGWo73knw4" }
+      ]
+    },
+    {
       title: "1번 · 화장실 타일 틈새 곰팡이, 햄찌가 쓱쓱 닦았어요",
       desc: "타일 틈새 청소솔로 쓱쓱 닦는 햄찌 1편이에요.",
       youtube: "https://youtube.com/shorts/yJDI2VMx2l4",
