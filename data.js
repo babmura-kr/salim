@@ -22,8 +22,8 @@ window.SALIM = {
   /* 사이트 공통 */
   site: {
     brand: "햄찌의 자취방 · WildFrame Studio",
-    handle: "@wildframe_studio_kr",
-    youtube: "https://www.youtube.com/@wildframe_studio_kr",
+    handle: "@hamzzi_living",
+    youtube: "https://www.youtube.com/@hamzzi_living",
     updated: "2026-12-22",
     videoNote: "새 영상이 올라오면 이 아래에 영상별로 한 칸씩 늘리고, 그 영상에 소개된 꿀템 최저가 링크를 바로 걸어 둘게요."
   },
@@ -40,14 +40,24 @@ window.SALIM = {
       ]
     }
   */
-  videos: [],
+  videos: [
+    {
+      title: "1번 · 화장실 타일 틈새 곰팡이, 햄찌가 쓱쓱 닦았어요",
+      desc: "타일 틈새 청소솔로 쓱쓱 닦는 햄찌 1편이에요.",
+      youtube: "https://youtube.com/shorts/yJDI2VMx2l4",
+      kicker: "1번",
+      items: [
+        { initial: "솔", name: "모나코올리브 V컷팅 틈새 청소솔 화이트 2개", price: "4,900원", link: "https://link.coupang.com/a/jGPzeeFUho" }
+      ]
+    }
+  ],
 
   /* ---------- 자취·살림 꿀템 모음 (24개) ---------- */
   items: [
     /* 청소·욕실 */
     { cat: "청소·욕실", name: "욕실 곰팡이 제거 젤", badge: "자취 필수", tip: "실리콘 줄눈에 낀 검은 곰팡이에 젤처럼 발라 두면 문지르지 않아도 깔끔해져요." },
     { cat: "청소·욕실", name: "실리콘 배수구 트랩", badge: "머리카락 싹", tip: "배수구에 끼워 두기만 하면 머리카락과 이물질을 한 번에 걸러요. 뽑아서 버리면 끝." },
-    { cat: "청소·욕실", name: "규조토 발매트", badge: "욕실 인기", tip: "샤워 후 젖은 발을 한 번만 딛으면 물기가 순식간에 빠져요. 욕실 바닥이 덜 질척거려요." },
+    { cat: "청소·욕실", name: "마더스홈 메모리폼 발매트", link: "https://link.coupang.com/a/jynRpYSy3U", badge: "욕실 인기", tip: "샤워 후 젖은 발을 한 번만 딛으면 물기가 순식간에 빠져요. 욕실 바닥이 덜 질척거려요." },
     { cat: "청소·욕실", name: "욕실 물때 스퀴지", badge: "", tip: "샤워하고 유리와 타일에 남은 물기를 밀어 두면 물때가 덜 끼어요. 마무리 10초면 끝." },
     { cat: "청소·욕실", name: "변기 세정 정제", badge: "", tip: "물탱크에 하나 톡 떨어뜨려 두면 변기 청소 주기가 훨씬 길어져요." },
 
@@ -66,17 +76,30 @@ window.SALIM = {
     { cat: "주방·세탁", name: "전자레인지 물튀김 방지 커버", badge: "", tip: "데우기만 하면 전자레인지 안이 난리가 되는데, 덮고 돌리면 닦는 일이 확 줄어요." },
 
     /* 방한·생활가전 */
-    { cat: "방한·생활가전", name: "전기요 (전기매트)", badge: "겨울 필수", tip: "잠들기 전 30분만 틀어 두면 이불 속이 훈훈해요. 소비전력 낮은 제품으로 고르세요." },
-    { cat: "방한·생활가전", name: "미니 온풍기", badge: "", tip: "책상·침대 옆에 가까이 두고 쓰는 소형 온풍기. 좁은 방에서도 자리를 덜 차지해요." },
-    { cat: "방한·생활가전", name: "문풍지", badge: "틈새 바람 차단", tip: "창문·문틈으로 새는 찬바람을 막아 주면 난방비를 아낄 수 있어요." },
-    { cat: "방한·생활가전", name: "대용량 핫팩", badge: "", tip: "출근길과 야외 활동에 하나씩 챙기면 든든해요. 붙이는형·주머니형 중 골라 담기." },
+    { cat: "방한·생활가전", name: "HanilMedical 탄소열선 전기방석", link: "https://link.coupang.com/a/jr0yoYZsyG", badge: "겨울 필수", tip: "잠들기 전 30분만 틀어 두면 이불 속이 훈훈해요. 소비전력 낮은 제품으로 고르세요." },
+    { cat: "방한·생활가전", name: "마레주로 PTC 미니 온풍기", link: "https://link.coupang.com/a/jq58BSR9ci", badge: "", tip: "책상·침대 옆에 가까이 두고 쓰는 소형 온풍기. 좁은 방에서도 자리를 덜 차지해요." },
+    { cat: "방한·생활가전", name: "히트키퍼 대용량 문풍지 20m", link: "https://link.coupang.com/a/jtoYwY51X2", badge: "틈새 바람 차단", tip: "창문·문틈으로 새는 찬바람을 막아 주면 난방비를 아낄 수 있어요." },
+    { cat: "방한·생활가전", name: "마이핫 보온대 160g 40개", link: "https://link.coupang.com/a/jwIQPYEvYa", badge: "", tip: "출근길과 야외 활동에 하나씩 챙기면 든든해요. 붙이는형·주머니형 중 골라 담기." },
     { cat: "방한·생활가전", name: "무선 LED 센서등", badge: "현관·옷장용", tip: "사람이 지나가면 자동으로 켜져서 현관·옷장에 은은한 빛이 생겨요. 배선 필요 없어요." },
 
     /* 기타 꿀템 */
     { cat: "기타 꿀템", name: "무타공 접착 후크", badge: "보증금 지키기", tip: "구멍 없이 붙여서 수건·자석·청소도구를 걸어요. 이사 갈 때 깔끔하게 떼면 끝." },
     { cat: "기타 꿀템", name: "습기제거제 (제습제)", badge: "장마·결로", tip: "옷장·신발장·베란다에 하나씩 두면 꿉꿉한 냄새와 결로를 줄여요." },
     { cat: "기타 꿀템", name: "문고리 걸이", badge: "", tip: "문고리에 걸기만 하면 가방·우산·수건 자리가 생겨요." },
-    { cat: "기타 꿀템", name: "방향제", badge: "", tip: "화장실·현관에 은은한 향을 두면 집에 들어오는 기분이 달라져요." }
+    { cat: "기타 꿀템", name: "방향제", badge: "", tip: "화장실·현관에 은은한 향을 두면 집에 들어오는 기분이 달라져요." },
+
+    /* 혼집픽 실제 링크 추가 */
+    { cat: "방한·생활가전", name: "홈플래닛 생수병 가습기", badge: "", tip: "생수병 꽂아 쓰는 가습기예요.", link: "https://link.coupang.com/a/jq59s9F2Ci" },
+    { cat: "기타 꿀템", name: "더자리 극세사 담요", badge: "", tip: "밍크 극세사 담요예요.", link: "https://link.coupang.com/a/jr0BcsPag0" },
+    { cat: "기타 꿀템", name: "디에이메디칼 게르마늄 찜질기", badge: "", tip: "등·배 찜질용이에요.", link: "https://link.coupang.com/a/jto21C43Mq" },
+    { cat: "주방·세탁", name: "필립스 무선 전기 주전자", badge: "", tip: "무선 전기 주전자예요.", link: "https://link.coupang.com/a/ju3Ue8R2bc" },
+    { cat: "기타 꿀템", name: "IAWI 스마일 슬리퍼", badge: "", tip: "실내 슬리퍼예요.", link: "https://link.coupang.com/a/ju3XXprWns" },
+    { cat: "기타 꿀템", name: "마른파이브 기모 발열내의", badge: "", tip: "기모 발열내의 세트예요.", link: "https://link.coupang.com/a/jwIOlhyPeu" },
+    { cat: "방한·생활가전", name: "탐사 단열뽁뽁이 10m", badge: "", tip: "창문 단열용이에요.", link: "https://link.coupang.com/a/jynG5paB2W" },
+    { cat: "기타 꿀템", name: "알로코리아 손난로 보조배터리 22,900원", badge: "", tip: "손난로 겸 보조배터리예요.", link: "https://link.coupang.com/a/jzmiE3R0dE" },
+    { cat: "방한·생활가전", name: "타이거라이프 방한커튼 22,900원", badge: "", tip: "현관 방풍·방한커튼이에요.", link: "https://link.coupang.com/a/jzmjKpGOc0" },
+    { cat: "기타 꿀템", name: "보몽드 극세사 누빔패드 17,900원", badge: "", tip: "극세사 누빔패드예요.", link: "https://link.coupang.com/a/jz2ztGWdBk" },
+    { cat: "청소·욕실", name: "스카치 결로방지 물흡수 테이프 14,070원", badge: "", tip: "창틀 결로 물기 흡수용이에요.", link: "https://link.coupang.com/a/jz2ApvZYqa" },
   ],
 
   /* ---------- 자주 묻는 살림 팁 (아코디언) ---------- */
@@ -107,3 +130,4 @@ window.SALIM = {
     }
   ]
 };
+/* redeploy-check 2026-12-22 16:18 KST */
