@@ -253,6 +253,8 @@
         box-shadow: 0 4px 12px rgba(120, 80, 35, 0.14);
       }
       @media (prefers-color-scheme: dark) { .item-initial { color: var(--butter); } }
+      .item-initial, .buy-initial { position: relative; overflow: hidden; }
+      .item-initial img, .buy-initial img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
       .item-cat { font-size: 11.5px; font-weight: 900; color: var(--ink-soft); letter-spacing: 0.02em; }
       .item h3 { margin: 2px 0 0; font-size: 16px; font-weight: 900; line-height: 1.35; }
       .item-badge {
@@ -612,6 +614,10 @@
             .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
         }
         function url(u) { return /^https?:\/\//i.test(u || "") ? u : "#"; }
+        function photo(it, cls, fallback) {
+          var img = it.img ? '<img src="' + esc(url(it.img)) + '" alt="" loading="lazy" onerror="this.remove()" />' : "";
+          return '<span class="' + cls + '" aria-hidden="true">' + esc(fallback) + img + "</span>";
+        }
 
         /* ---------- 영상별 최저가 카드 ---------- */
         var ORD = ["첫", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉", "열"];
@@ -634,7 +640,7 @@
               var go = link === "#"
                 ? '<span class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</span>'
                 : '<span class="buy-go">쿠팡 최저가<br />보러 가기 →</span>';
-              var inner = '<span class="buy-initial" aria-hidden="true">' + esc(it.initial || (it.name || "").charAt(0)) + "</span>" +
+              var inner = photo(it, "buy-initial", it.initial || (it.name || "").charAt(0)) +
                 '<span class="buy-main"><span class="buy-name">' + esc(it.name) + '</span><span class="buy-price">' +
                 (it.price ? "<b>" + esc(it.price) + "</b> · 확인 가격" : "가격 확인") + "</span></span>" + go;
               return link === "#"
@@ -678,7 +684,7 @@
             var badge = it.badge ? '<span class="item-badge">' + esc(it.badge) + "</span>" : "";
             return '<article class="item" data-cat="' + esc(it.cat) + '">' +
               '<div class="item-top">' +
-                '<span class="item-initial" aria-hidden="true">' + esc((it.name || "").charAt(0)) + "</span>" +
+                photo(it, "item-initial", (it.name || "").charAt(0)) +
                 '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span>" + badge + "<h3>" + esc(it.name) + "</h3></div>" +
               "</div>" +
               '<div class="item-body"><p>' + esc(it.tip) + "</p>" + slot + "</div>" +
