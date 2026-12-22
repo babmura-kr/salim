@@ -228,7 +228,7 @@
       .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
       @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, 1fr); } }
       @media (min-width: 980px) { .grid { grid-template-columns: repeat(4, 1fr); } }
-      @media (max-width: 360px) { .grid { grid-template-columns: 1fr; } }
+      @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
       .item {
         background: var(--card); border: 1px solid var(--line);
         border-radius: 20px; overflow: hidden;
@@ -239,6 +239,7 @@
         position: relative; padding: 18px 16px 14px;
         display: flex; align-items: center; gap: 12px;
       }
+      .item-top > div { min-width: 0; }
       .item[data-cat="청소·욕실"] .item-top { background: var(--sage-soft); }
       .item[data-cat="정리·수납"] .item-top { background: var(--butter-soft); }
       .item[data-cat="주방·세탁"] .item-top { background: var(--terra-soft); }
@@ -255,9 +256,9 @@
       .item-cat { font-size: 11.5px; font-weight: 900; color: var(--ink-soft); letter-spacing: 0.02em; }
       .item h3 { margin: 2px 0 0; font-size: 16px; font-weight: 900; line-height: 1.35; }
       .item-badge {
-        position: absolute; top: 10px; right: 10px;
+        display: inline-block; margin-left: 5px; vertical-align: 1px; white-space: nowrap;
         background: var(--btn-bg); color: var(--btn-ink);
-        font-size: 11px; font-weight: 900; padding: 4px 9px; border-radius: 99px;
+        font-size: 11px; font-weight: 900; padding: 2px 8px; border-radius: 99px;
       }
       .item-body { padding: 13px 16px 16px; display: flex; flex-direction: column; flex: 1; }
       .item p { margin: 0; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; flex: 1; }
@@ -674,9 +675,9 @@
               : '<div class="slot"><span class="dot"></span>쿠팡 최저가 링크 준비 중</div>';
             var badge = it.badge ? '<span class="item-badge">' + esc(it.badge) + "</span>" : "";
             return '<article class="item" data-cat="' + esc(it.cat) + '">' +
-              '<div class="item-top">' + badge +
+              '<div class="item-top">' +
                 '<span class="item-initial" aria-hidden="true">' + esc((it.name || "").charAt(0)) + "</span>" +
-                '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span><h3>" + esc(it.name) + "</h3></div>" +
+                '<div><span class="item-cat">' + esc(it.cat) + " · 최저가</span>" + badge + "<h3>" + esc(it.name) + "</h3></div>" +
               "</div>" +
               '<div class="item-body"><p>' + esc(it.tip) + "</p>" + slot + "</div>" +
             "</article>";
