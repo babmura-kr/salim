@@ -13,7 +13,7 @@
    3) 자주 묻는 살림 팁 수정    →  SALIM.faqs 를 고치세요.
 
    카테고리(cat)는 아래 다섯 가지 중 하나만 씁니다:
-     "청소·욕실" / "정리·수납" / "주방·세탁" / "방한·생활가전" / "기타 꿀템"
+     "청소·욕실" / "정리·수납" / "주방·세탁" / "방한·생활가전" / "기타 꿀템" / "요리재료·도구"
 
    문장 안에 큰따옴표(")를 쓸 때는 \" 처럼 앞에 역슬래시를 붙이거나
    '작은따옴표'로 감싸 주세요. 쉼표(,)를 빼먹으면 페이지가 안 보여요. */
@@ -24,7 +24,7 @@ window.SALIM = {
     brand: "햄찌의 자취방",
     handle: "@hamzzi_living",
     youtube: "https://www.youtube.com/@hamzzi_living",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     videoNote: "새 영상이 올라오면 이 아래에 영상별로 한 칸씩 늘리고, 그 영상에 소개된 꿀템 최저가 링크를 바로 걸어 둘게요."
   },
 
@@ -47,7 +47,7 @@ window.SALIM = {
       youtube: "https://youtube.com/shorts/TOWsMs6bhCA",
       kicker: "3번",
       items: [
-        { initial: "트", name: "코멧 15cm 틈새 4단 트롤리", price: "11,990원", link: "https://link.coupang.com/a/jGWrM9tW32" }
+        { initial: "트", name: "코멧 15cm 틈새 4단 트롤리", img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/13836759707743-a28749bd-0446-499c-8837-66b4e79c48b9.jpg", price: "11,990원", link: "https://link.coupang.com/a/jGWrM9tW32" }
       ]
     },
     {
@@ -118,6 +118,51 @@ window.SALIM = {
     { cat: "방한·생활가전", name: "타이거라이프 방한커튼 22,900원", img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/acaf/4dcb9d6105f3934f3918c246bffb718f2025d030280e8bd19e66dcae475b.jpg", badge: "", tip: "현관 방풍·방한커튼이에요.", link: "https://link.coupang.com/a/jzmjKpGOc0" },
     { cat: "기타 꿀템", name: "보몽드 극세사 누빔패드 17,900원", img: "https://img3c.coupangcdn.com/image/retail/images/966830808705719-72d153b3-be3a-4dd1-83a4-24ae6a0c17e0.jpg", badge: "", tip: "극세사 누빔패드예요.", link: "https://link.coupang.com/a/jz2ztGWdBk" },
     { cat: "청소·욕실", name: "스카치 결로방지 물흡수 테이프 14,070원", img: "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/27755324326884-fca84b9e-d079-4d14-b128-47aac14ad317.png", badge: "", tip: "창틀 결로 물기 흡수용이에요.", link: "https://link.coupang.com/a/jz2ApvZYqa" },
+
+    /* 요리재료·도구 (햄찌 일상 요리 장면, 실제 쿠팡파트너스 링크만) */
+    { cat: "요리재료·도구", name: "해피정 진뚝배기 해장기A 3호 13.5cm", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 4,100원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYom9pag0" },
+    { cat: "요리재료·도구", name: "남선 보글보글 편수 황냄비 20cm", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 7,020원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYpshxqw0" },
+    { cat: "요리재료·도구", name: "지구알미늄 업소용 마블코팅 프라이팬 18cm", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 5,800원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYqsJU2to" },
+    { cat: "요리재료·도구", name: "키친플라워 모노 시트 도마 그린 중", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 4,250원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYYhneun6" },
+    { cat: "요리재료·도구", name: "해피콜 비바 페스타 실리콘 국자 샌드옐로우", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 4,020원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFY2gLj820" },
+    { cat: "요리재료·도구", name: "퓨어미즈키 실리콘 대형 와이드 뒤집개 아이보리", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 4,690원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFY5p6dFxk" },
+    { cat: "요리재료·도구", name: "발룬피니 연마제 없는 스텐 타공 양손 채반 23cm", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 4,990원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFY6GSxgbI" },
+    { cat: "요리재료·도구", name: "국산 절구 플라스틱 마늘다지기 나무 방망이 세트", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 3,420원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFY8olJDlk" },
+    { cat: "요리재료·도구", name: "편백주걱 소", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 4,000원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFY9Fu7z08" },
+    { cat: "요리재료·도구", name: "아뻬티 스텐 악어집게 중 23cm", badge: "요리도구", tip: "햄찌 일상 요리 장면에 쓰는 요리도구예요. 2026-12-22 확인 1,800원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZaSMvPNY" },
+    { cat: "요리재료·도구", name: "브론디 알뜰 천연펄프 키친타올 130매 4개", badge: "주방상비템", tip: "햄찌 일상 요리 장면에 쓰는 주방상비템예요. 2026-12-22 확인 3,690원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZozeVzuC" },
+    { cat: "요리재료·도구", name: "코멧 플러스 위생용 장갑 200개", badge: "주방상비템", tip: "햄찌 일상 요리 장면에 쓰는 주방상비템예요. 2026-12-22 확인 3,700원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZpLKwCfQ" },
+    { cat: "요리재료·도구", name: "지퍼락 그립앤실 지퍼백 냉장용 중 20개입", badge: "주방상비템", tip: "햄찌 일상 요리 장면에 쓰는 주방상비템예요. 2026-12-22 확인 2,400원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZq55KYAC" },
+    { cat: "요리재료·도구", name: "뿌리또 뜯어쓰는 톡톡랩 120p 42m", badge: "주방상비템", tip: "햄찌 일상 요리 장면에 쓰는 주방상비템예요. 2026-12-22 확인 2,790원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZsm5Btca" },
+    { cat: "요리재료·도구", name: "레이놀즈 알루미늄 쿠킹호일 30cm x 8m", badge: "주방상비템", tip: "햄찌 일상 요리 장면에 쓰는 주방상비템예요. 2026-12-22 확인 3,410원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZtw8lmO4" },
+    { cat: "요리재료·도구", name: "코멧 소프트 터치 수세미 그레이 2개입", badge: "주방상비템", tip: "햄찌 일상 요리 장면에 쓰는 주방상비템예요. 2026-12-22 확인 3,420원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZuONe57c" },
+    { cat: "요리재료·도구", name: "굿다이닝 매트 둥근볼 G-0411 블랙", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 1,500원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZd75WNoq" },
+    { cat: "요리재료·도구", name: "발룬피니 스텐 원형 플레이트 접시 실버 2개", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 4,440원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZgzu58Sq" },
+    { cat: "요리재료·도구", name: "코멧 국산 스테인레스 성인 수저세트 2세트", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 4,990원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZhKFlIzs" },
+    { cat: "요리재료·도구", name: "라이프란스 베이직 투톤 무광 머그컵 360ml 네이비", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 3,050원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZi3StsXs" },
+    { cat: "요리재료·도구", name: "생활미소 사출 다회용 밀폐사각용기 300ml 5개", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 3,500원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZkhaO7jg" },
+    { cat: "요리재료·도구", name: "리빙선데이 모던 트레이 핑크", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 2,500원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZlDDevIG" },
+    { cat: "요리재료·도구", name: "리빙메이트 플라스틱 팔각 물컵 270ml 흑색 5개", badge: "식기", tip: "햄찌 일상 요리 장면에 쓰는 식기예요. 2026-12-22 확인 4,790원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFZm4hB7im" },
+    { cat: "요리재료·도구", name: "더담은 국내산 여왕의 만찬 우리미 수라쌀 미소진품 백미 2kg", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 7,980원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYaGh7DuC" },
+    { cat: "요리재료·도구", name: "해들원 페루 적두 1kg", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 5,700원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYbQ4nW6C" },
+    { cat: "요리재료·도구", name: "해표 사조 찹쌀가루 350g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 3,630원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYcZs3age" },
+    { cat: "요리재료·도구", name: "인우에프앤씨 더맛나 썰은 배추김치 1kg", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 4,060원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYea54Pgy" },
+    { cat: "요리재료·도구", name: "햇님마을 국산 고춧가루 보통매운맛 50g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 4,980원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYfhUHwbY" },
+    { cat: "요리재료·도구", name: "동원 참치액 진 500g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 3,690원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYgdL5RxA" },
+    { cat: "요리재료·도구", name: "햇살담은 두번 달여 더 진한 진간장 200ml", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 1,960원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYhkBkRAO" },
+    { cat: "요리재료·도구", name: "백설 하얀설탕 400g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 1,750원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYivY4enk" },
+    { cat: "요리재료·도구", name: "백설 맛소금 250g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 510원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYjMPDNYG" },
+    { cat: "요리재료·도구", name: "해표 카놀라유 500ml", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 2,480원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYkYkpEHI" },
+    { cat: "요리재료·도구", name: "다진 마늘 큐브 냉동 150g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 3,200원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYl10ZjPM" },
+    { cat: "요리재료·도구", name: "손질 대파 80g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 990원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFYnub0f4S" },
+    { cat: "요리재료·도구", name: "순창궁 재래식 된장 170g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-23 확인 1,920원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jHTwwLXNEy" },
+    { cat: "요리재료·도구", name: "맑은물에 촌두부 찌개용 300g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-23 확인 1,090원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jHTy40cp6j" },
+    { cat: "요리재료·도구", name: "인큐 애호박 250g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-23 확인 2,300원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jHTEkkc4OG" },
+    { cat: "요리재료·도구", name: "한입 감자 500g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-23 확인 1,250원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jHTH6yi8bs" },
+    { cat: "요리재료·도구", name: "국내산 양파 300g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-23 확인 990원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jHTKJEjoHs" },
+    { cat: "요리재료·도구", name: "국내산 청양고추 60g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-23 확인 1,280원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jHTOHPHKsS" },
+    { cat: "요리재료·도구", name: "묵은지 천년의반찬 2kg", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 19,900원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFn9v2JADQ" },
+    { cat: "요리재료·도구", name: "대두식품 김치찌개용 돼지고기 500g", badge: "요리재료", tip: "햄찌 일상 요리 장면에 쓰는 요리재료예요. 2026-12-22 확인 9,980원, 가격은 쿠팡 표기 기준이에요.", link: "https://link.coupang.com/a/jFocaP59hs" },
   ],
 
   /* ---------- 자주 묻는 살림 팁 (아코디언) ---------- */
